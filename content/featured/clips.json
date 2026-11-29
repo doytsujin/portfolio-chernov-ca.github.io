@@ -7,7 +7,7 @@
    "project": "massive-gpu",
    "local": false,
    "seconds": 30.03,
-   "bytes": 12392868,
+   "bytes": 23805389,
    "captions": [
     {
      "at": 0.0,
@@ -25,9 +25,9 @@
      "sub": ""
     }
    ],
-   "mp4_sha256": "66311a5e8194d41053800602254a1a4b9a5f3a484a009bcc01883cc843dccdec",
-   "poster_sha256": "f7b56fb45c24f1eb2afa7185656ada3e2d131f844133d2714cdf86fc36a3c1b8",
-   "og_sha256": "e5e94116ef50a8db39807c1ef7190b9d74d20caee54097c7176552b982c053c7"
+   "mp4_sha256": "0595befa2931028e034c09804e5af8a1e2eb2aecd01a95f759ac5e5d2fbe7493",
+   "poster_sha256": "5c627b5c70d16309566822d13fc58b8cbfbddd6a0151859e329385fc0527106b",
+   "og_sha256": "0be1ae31b66ade96621152e00cff929f8f3cb06e2cdb7b015e9df2005ebdfb11"
   },
   {
    "slug": "semantic-gateway",
@@ -36,7 +36,7 @@
    "project": "semantic-gateway-demo",
    "local": false,
    "seconds": 30.03,
-   "bytes": 9056679,
+   "bytes": 16790821,
    "captions": [
     {
      "at": 0.0,
@@ -59,9 +59,9 @@
      "sub": "Every hit names its pack and document"
     }
    ],
-   "mp4_sha256": "68369070e8899dce87417ce55a0b58dcdbfd84ce0fed009cdcc897f6d00afef4",
-   "poster_sha256": "66302b60c1bc69182585f6c6f10093dad0a1f2dca5c80189c2aed2b2ce59e424",
-   "og_sha256": "e53643658d40f960cfc4f13232c18a24e220aef39e9b6e56b5cc4726b634a075"
+   "mp4_sha256": "758efaba6dcec0c29f6479a4ba5ffb9a6fd78658a85a93b757f2f78b51354c4d",
+   "poster_sha256": "681a3f5160aaa9e49638517c6cef7050bd9d886778e3d310e32586cbf47ebdf9",
+   "og_sha256": "764884f77e7ca8fec2553d54fb6056ca8fb1d0f79fd40266bde534a68cd9e60e"
   },
   {
    "slug": "pdf-gateway",
@@ -70,7 +70,7 @@
    "project": "semantic-gateway-pdfs-demo",
    "local": false,
    "seconds": 30.0,
-   "bytes": 7134370,
+   "bytes": 10125698,
    "captions": [
     {
      "at": 0.0,
@@ -98,9 +98,9 @@
      "sub": "Every hit names its pack and document"
     }
    ],
-   "mp4_sha256": "07f1f6eec6d886d1dda104b7b466554d03e15b44f53d1f5007999bc5b5fbf56b",
-   "poster_sha256": "86f83922c8eeabeb6c6c759f79e094966555cf7b2dfa04af6ddf425d7323ccd7",
-   "og_sha256": "1358770cb4b4d00cf487c2e7baf8163ae8a1da7048d530e35157785013729199"
+   "mp4_sha256": "9b7f477d5a87718487facf2046930ea07245ce4b02cfc93310331996874ea9e8",
+   "poster_sha256": "ef18c5e2ff44c00d626cb1289b138dc90ab9eab774d0619f93b0dfa50790403b",
+   "og_sha256": "c7ef929c4658d987e792d243f4f97fad3960223054ec2bb50afc9b61d070ac0d"
   },
   {
    "slug": "grafferene",
@@ -216,7 +216,7 @@
    "project": "agentic-lims",
    "local": true,
    "seconds": 30.0,
-   "bytes": 9365602,
+   "bytes": 13075095,
    "captions": [
     {
      "at": 0.0,
@@ -234,9 +234,9 @@
      "sub": "Collected, analyzed, stored, served, retrieved: every hop drawn"
     }
    ],
-   "mp4_sha256": "d531945d7e58346d30851bc8e466c52842a2925fe62e104aa96f9595c79415ed",
-   "poster_sha256": "6f119c4b0e8bb86b9ee0ef1ad494f0b1ac3d30652d9fbf6a0fcfde8a053e80e1",
-   "og_sha256": "3847f5544d478b01dbb19941351ec856621fcaaf54850298fa3d131e6451f893"
+   "mp4_sha256": "b4c3bc70bf2ad68e91dd2553d2dfad856a9009bb9fa854ca334ae16ed9417725",
+   "poster_sha256": "6a6035c3736af563cfedfb6106ba73f17d18c54d161fdb7ff3e6ae4071fc2c94",
+   "og_sha256": "93c53434d4e26148932c8ae07fc6e740a5dc78232f9286629c893d91ae50cbe3"
   },
   {
    "slug": "agentic-loom",
@@ -332,7 +332,7 @@
    "project": "agentium-db",
    "local": false,
    "seconds": 33.3,
-   "bytes": 1842324,
+   "bytes": 2843038,
    "captions": [
     {
      "at": 0.0,
@@ -350,10 +350,10 @@
      "sub": ""
     }
    ],
-   "mp4_sha256": "460166235e6a2ac83a205a0e1be39fc8437a299804c7f20d282bcb74d0022ce0",
-   "poster_sha256": "a93b7126c20ee65ef99d5ce35de06f446402ba7373f15f6e11f3dc37a9e2e828",
+   "mp4_sha256": "57522273280a36ef74e0cfcfb6224882fdfc8683973b080af7b4e8312ec6a677",
+   "poster_sha256": "d1741b61ce173c39853780466c0a7d14aaae6ee43d1503ab1754e495c401e36a",
    "where": "Cut from the recording {site} shows, made from the running system with orders typed into the chat, in real time: the first request, faded in and out.",
-   "og_sha256": "a274c43376aacd51714810535f699992c167239017ad3852ca9929a9ed127a35"
+   "og_sha256": "3d33c5f8180d6e30d795373902a0faa01dfd4655d4e1c86c89f5e0f3e6a52cb0"
   },
   {
    "slug": "archlab",
@@ -641,7 +641,7 @@
    "project": "agent-scope-gene-agents",
    "local": false,
    "seconds": 35.17,
-   "bytes": 2162291,
+   "bytes": 3393090,
    "captions": [
     {
      "at": 0.3,
@@ -664,10 +664,10 @@
      "sub": "It is not on the gateway's allow-list. A request during cooldown was refused by the agent itself."
     }
    ],
-   "mp4_sha256": "b93b788d555158992cb81233b12d90d8445e48063be7c27e135c4c148f3aea59",
-   "poster_sha256": "eeb179a5683a98b6a52419eac15618a2487727fa126747a26a44cccfe08643b7",
+   "mp4_sha256": "e96901c0c86f6a0dc332aa95c6cbe25c5795a9eb922a449c3b6c52208e04be40",
+   "poster_sha256": "413708a7bed1abf7ddff040c41304e7064cef6b7d6d77afec90302ef24156fef",
    "where": "Cut from the recording {site} shows, made from the running app driven by a script, with commands typed into its chat, in real time; four of its captions, faded in and out.",
-   "og_sha256": "3fb56ce7ff19f2585194abc1f0570dcefff6e5aafa05934266280242dc4042a5"
+   "og_sha256": "4f8cc1bed2d21a67227d53108b8f69ced6bcaa09b61e90d7e9eb215ccf5b4b1d"
   },
   {
    "slug": "ops-agent",
@@ -676,7 +676,7 @@
    "project": "agent-scope-ops-agent",
    "local": false,
    "seconds": 30.9,
-   "bytes": 1414393,
+   "bytes": 2257403,
    "captions": [
     {
      "at": 0.4,
@@ -689,10 +689,10 @@
      "sub": "The decision says actuated: false, and the read-back shows the freezer unchanged at 1."
     }
    ],
-   "mp4_sha256": "928c8a7e0cb6c79821e810b2f50a6804553b2e9c54bd685af866414e6f8ac1d7",
-   "poster_sha256": "344d6ce22ffdb92a7b6a5c501812c3610dfad808061896e7d7dd545dba431b91",
+   "mp4_sha256": "660e220b431f9de69fc55d44aa7445251c002f4fca297ba411ca571bd69aad65",
+   "poster_sha256": "3b3ea2fe5d21c681fec4b10a845638bfe14dca9c4768ef71bcb4803208297cb9",
    "where": "Cut from the recording {site} shows, made from the running app against a live k3s cluster, with orders typed into its chat, in real time; two of its captions, faded in and out.",
-   "og_sha256": "862dbb9c98a08b1c196f682c1856ecea2610d1927d76060da3b19712a43561c2"
+   "og_sha256": "761b1c9bfe4ac2aa3bfa99efb1207af467df9cf836f2b925b22d2268ac8d04f8"
   },
   {
    "slug": "agentic-delivery",
@@ -701,7 +701,7 @@
    "project": "agentic-delivery",
    "local": false,
    "seconds": 35.33,
-   "bytes": 1713421,
+   "bytes": 2839703,
    "captions": [
     {
      "at": 0.2,
@@ -719,11 +719,11 @@
      "sub": "the tests as they were before the change fail against its code."
     }
    ],
-   "mp4_sha256": "c623e9c657aaaaf747bd9103f6bfa83e4bdb9b126491bb448b5795140574c7db",
-   "poster_sha256": "73d3efd21c285aa63fada074d55a64e15c0fbcd5266a40ca08faf4e6521050e4",
+   "mp4_sha256": "41897677841e860a2e426cefaa2f678b9e63ced3fa14f7fb578e553889ddf875",
+   "poster_sha256": "8f9feb686043b0f77b4c4e3eb25d64b501999832340361d85a566e00a5a7f4a5",
    "where": "Cut from the recording {site} shows, made from the running system on a local k3s cluster, with commands typed into its chat and the attempts scripted, in real time; three of its captions, faded in and out.",
-   "og_sha256": "e618d846aa8037108c0487b7c94f03df7ab4e46d608b748aa6ee3a8a74849c81"
+   "og_sha256": "6eb664c423248aff9037c97264fa769f281e5ce673f35842a1bf279a623d5750"
   }
  ],
- "og_sha256": "7d3fafedb8c493513ad37004fb327f7c047e769ec75f9a661277c81a0790d0bc"
+ "og_sha256": "2c5fea24cf179937ef8b2b5ee0a370e97d00fdd9d1077bec09506f8af6197dfd"
 }
