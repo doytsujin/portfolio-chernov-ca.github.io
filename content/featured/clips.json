@@ -477,7 +477,7 @@
    "project": "agent-scope",
    "local": false,
    "seconds": 30.0,
-   "bytes": 1252471,
+   "bytes": 1266759,
    "captions": [
     {
      "at": 0.0,
@@ -495,25 +495,25 @@
      "sub": "Two governed clusters, and one workload adrift between them."
     },
     {
-     "at": 14.2,
+     "at": 14.1,
      "text": "readiness: Ranked by fitness for work.",
      "sub": "Left to right by whether a node can be handed work right now."
     },
     {
-     "at": 19.4,
+     "at": 19.3,
      "text": "provenance: Lineage reads downward.",
      "sub": "Sources at the top, derived work beneath."
     },
     {
-     "at": 24.6,
+     "at": 24.5,
      "text": "risk: What hurts most sits in the middle.",
      "sub": "Concentric by blast radius."
     }
    ],
-   "mp4_sha256": "d1a19aa39b593a84221ec9c5d57fbee3174dbc5113dfb038a523a3bb7dee4fe1",
-   "poster_sha256": "8523043e3c7d1cfdd2a6fa0e8ba8335d255d0c6d633d633711a08743ed384b63",
+   "mp4_sha256": "793c018ebf383cf9bd9c74b43e1f90bcc0e60d3b96c64fd8813c7c06c8b02093",
+   "poster_sha256": "838afcb90963bfd5530294b0161d26e7597ab924de07fc77d912ed7b53ccfd0b",
    "where": "Recorded from {site} at 150 % page zoom, with real mouse input, in real time.",
-   "og_sha256": "4a9ba460feecad6e2c18f383b55af5e0f6a3073aeaf88a1b162a9cadba814478"
+   "og_sha256": "3f11df530ced0df22abc7fa38142ab5624e093fe0c90091d929acb658c7c1b5f"
   },
   {
    "slug": "agentic-datasets",
