@@ -1755,6 +1755,10 @@
         "url": "https://brainapi.org/#agentium-db"
       },
       {
+        "label": "Business brief (PDF)",
+        "url": "briefs/agentium-db-brief.pdf"
+      },
+      {
         "label": "Agent Scope",
         "url": "https://agentscope.ca"
       },

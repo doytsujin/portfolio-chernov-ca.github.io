@@ -159,11 +159,13 @@ def copy_button(target: str, what: str) -> str:
     )
 
 
-def link_list(links: list[dict]) -> str:
+def link_list(links: list[dict], prefix: str = "") -> str:
+    """A local link (a file this site serves) is written relative to the page, so `prefix`."""
     if not links:
         return ""
     items = [
-        f'<a class="{"lnk mono" if l.get("mono") else "lnk"}" href="{esc(l["url"])}" '
+        f'<a class="{"lnk mono" if l.get("mono") else "lnk"}" '
+        f'href="{esc(l["url"] if l["url"].startswith(("https://", "#")) else prefix + l["url"])}" '
         f'target="_blank" rel="noopener noreferrer">{esc(l["label"])}</a>'
         for l in links
     ]
@@ -236,7 +238,7 @@ def render_project(p: dict, index: int, *, prefix: str, standalone: bool) -> str
 
     if p.get("no_url_reason"):
         parts.append(f'<p class="no-url">{esc(p["no_url_reason"])}</p>')
-    parts.append(link_list(p.get("links", [])))
+    parts.append(link_list(p.get("links", []), prefix))
     parts.append(f"</{tag}>")
     return "\n".join(parts)
 
