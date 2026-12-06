@@ -474,5 +474,22 @@
     "url": "https://demo.brainapi.org"
    }
   ]
+ },
+ {
+  "slug": "mountable-datasets",
+  "tag": "Product",
+  "period": "2026 – present",
+  "name": "Mountable Datasets",
+  "desc": "Data that snaps into place",
+  "links": [
+   {
+    "label": "mountabledatasets.ca",
+    "url": "https://mountabledatasets.ca"
+   },
+   {
+    "label": "awaw.ai: In development",
+    "url": "https://awaw.ai/#development"
+   }
+  ]
  }
 ]

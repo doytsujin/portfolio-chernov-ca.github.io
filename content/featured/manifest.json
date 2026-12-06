@@ -5,7 +5,7 @@
   "sub": "Live sites, demos, specifications and code.",
   "stats": [
    [
-    24,
+    25,
     "projects"
    ],
    [
@@ -13,7 +13,7 @@
     "research"
    ],
    [
-    5,
+    6,
     "product"
    ],
    [
@@ -25,10 +25,10 @@
     "for fun"
    ]
   ],
-  "pages": 10,
-  "entries": 24,
-  "pdf_sha256": "cf659f60215c449251b89eec9b8fcc84fde08113a90f3d520df889bb91822ce5",
-  "data_sha256": "a4cf91107c5ba6a53a588d6a837618ccbc49834500e548dabeb25f6578bf45f0"
+  "pages": 11,
+  "entries": 25,
+  "pdf_sha256": "f8aa72394b6d723237f96f7dccffa14e8155eb4ecaab1b9354c4805c3e5f3006",
+  "data_sha256": "a67a1a71b7a22df849a00b25b28eec15edcaab83d5f9078518c0660f9d2c98f4"
  },
  "publications": {
   "name": "Publications",
@@ -50,7 +50,7 @@
   ],
   "pages": 9,
   "entries": 13,
-  "pdf_sha256": "aae2ef8c3c5ba78b25ecf9e4295dca38515f2d4fb4f61f83d0b61fd434fa06da",
+  "pdf_sha256": "69754d3ea13ba8834c1be694ec02932380634032332101c3d233254a491c0948",
   "data_sha256": "c72a34f9bc023658d5a7d02d6fe5d14305e98aa8bc37c00f8f5f010b1f1f049d"
  },
  "talks": {
@@ -73,7 +73,7 @@
   ],
   "pages": 5,
   "entries": 10,
-  "pdf_sha256": "49cc39e1ff603786d4d0c5dc2bf71a91c0a0952f56825d6f7abc36c598e626c0",
+  "pdf_sha256": "31159a87d4dd27ce6616fe33733d9addf6e92eb290d43bb1487c8a47a3287630",
   "data_sha256": "9b6afbeb9f12d6aeac2422ade87c8be48f21f52b47e61a516cf7cc297f0aa7be"
  },
  "writing": {
@@ -88,7 +88,7 @@
   ],
   "pages": 6,
   "entries": 22,
-  "pdf_sha256": "f2c88f8b4c28288c67db97808cf9c97f51e5d0305d292eb136d1fe4caa7fd4db",
+  "pdf_sha256": "923152055781fa82edc281779bea2f2e7e4534f2bb96247cb5cf5d5248630513",
   "data_sha256": "785427a07b5a0bc409406012af003a9b82421af331ce975a844e73b312dd1e12"
  }
 }
