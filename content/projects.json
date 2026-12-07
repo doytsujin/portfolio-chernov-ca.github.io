@@ -1881,8 +1881,12 @@
         "url": "https://mountabledatasets.ca"
       },
       {
-        "label": "awaw.ai: In development",
-        "url": "https://awaw.ai/#development"
+        "label": "awaw.ai: Mountable Datasets",
+        "url": "https://awaw.ai/#mountable"
+      },
+      {
+        "label": "Demo videos: Zenodo 10.5281/zenodo.24910515",
+        "url": "https://doi.org/10.5281/zenodo.24910515"
       }
     ]
   }
