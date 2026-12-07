@@ -712,9 +712,15 @@ def clip_where(c: dict) -> str:
 
 
 def clip_links(c: dict, pre: str, video: str) -> str:
+    # "doi": the clip's Zenodo record (the kit's tours.CLIPS "doi"), linked after the file.
+    doi = c.get("doi")
+    if doi is not None and not re.fullmatch(r"10\.5281/zenodo\.\d+", doi):
+        sys.exit(f'refusing: clip {c["slug"]}: "doi" is not a Zenodo DOI: {doi!r}')
+    zenodo = (f'<a class="lnk" href="https://doi.org/{esc(doi)}" target="_blank" rel="noopener noreferrer">'
+              f'Zenodo {esc(doi)}</a>') if doi else ""
     return (f'<span class="links inline"><a class="lnk" href="{esc(c["site"])}" target="_blank" rel="noopener noreferrer">'
             f'{esc(host(c["site"]))}</a><a class="lnk" href="{pre}../p/{esc(c["project"])}.html">The project</a>'
-            f'<a class="lnk" href="{video}">The video file</a></span>')
+            f'<a class="lnk" href="{video}">The video file</a>{zenodo}</span>')
 
 
 def clip_entry(c: dict) -> str:

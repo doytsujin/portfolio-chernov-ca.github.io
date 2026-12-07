@@ -762,6 +762,7 @@
    "mp4_sha256": "996955aed4f2e946b4f88af806db18b1673d78ae86288854b28ef900b4ffad23",
    "poster_sha256": "9ea743db206507134c56c1d5fab88d8ee92aaaa8a7407d3ff4b90187a35153e6",
    "where": "Recorded from a local build of the pack prototype, with the real pack files dropped through Chrome's own drag and drop and the question typed, in real time; {site} shows the whole recording.",
+   "doi": "10.5281/zenodo.24910515",
    "og_sha256": "e09e776e45dc17e1e0160a75e135918b6eaf0072e1d4883988ab74868e214196"
   }
  ],
