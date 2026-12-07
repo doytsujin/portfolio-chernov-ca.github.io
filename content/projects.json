@@ -1869,6 +1869,16 @@
     "og_image": "project-mountable-datasets-hero.webp",
     "image": "project-mountable-datasets.webp",
     "caption": "The first screen of mountabledatasets.ca. Blue bricks drop onto a base plate and snap on, printed in halftone: a single brick, a tall stack that carries the files, three towers under one bridge, and a small orange round brick riding on a stack, one for each kind of pack.",
+    "video": [
+      {
+        "src": "img/video/mountable-datasets-clip.mp4",
+        "poster": "img/video/mountable-datasets-clip-poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Screen recording of a possible Mountable Datasets interface: a third pack lands beside the two already mounted, comes apart into its documents and links to them, and a question typed in the Ask tab is answered from the pack just added.",
+        "caption": "A possible interface on the pack prototype, recorded on 2026-12-06 from a local build: 30 seconds of the 68-second recording, with the real pack files dropped through Chrome’s own drag and drop and the question typed, in real time, captions on screen and no sound. The third pack, EMA medicine overviews, lands beside the NIST and FDA packs already mounted and comes apart into its 40 documents, with 36 more links within it and to the two packs already there: 118 documents and 84 links in all. Asked which medicines contain tafamidis, the page answers from the pack just added: 2 documents. No language model is used, and search and answers run in the browser tab. The file is the one archived on Zenodo."
+      }
+    ],
     "body": [
       "A pack holds one dataset in one mountable piece: the index of its documents, its records, its views and its rules. Mounted from a file, a dropped folder or a web address, it describes itself: what it holds, the views it offers and what it needs from the host. It can then be searched, explored as a graph of its records, and asked questions whose answers cite the records they came from.",
       "The rules travel with the data. A pack states what it allows; operations are checked against those rules before they run, and a refusal says why. The same pack mounts in a browser tab, in a desktop app or on a server, and it can be handed to someone else as a single file. In the prototype, search runs in the browser and nothing leaves the page, which an automated browser test checks on every run.",
