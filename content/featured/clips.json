@@ -723,6 +723,46 @@
    "poster_sha256": "8f9feb686043b0f77b4c4e3eb25d64b501999832340361d85a566e00a5a7f4a5",
    "where": "Cut from the recording {site} shows, made from the running system on a local k3s cluster, with commands typed into its chat and the attempts scripted, in real time; three of its captions, faded in and out.",
    "og_sha256": "6eb664c423248aff9037c97264fa769f281e5ce673f35842a1bf279a623d5750"
+  },
+  {
+   "slug": "mountable-datasets",
+   "name": "Mountable Datasets, a possible interface",
+   "site": "https://mountabledatasets.ca/",
+   "project": "mountable-datasets",
+   "local": true,
+   "seconds": 29.97,
+   "bytes": 28722934,
+   "captions": [
+    {
+     "at": 0.0,
+     "text": "Add a third pack: drop it beside them",
+     "sub": "ema-epar.vol"
+    },
+    {
+     "at": 0.7,
+     "text": "Mounted beside them: EMA medicine overviews",
+     "sub": "40 more documents, in a district of their own"
+    },
+    {
+     "at": 6.4,
+     "text": "36 more links: within it, and to the two packs already here",
+     "sub": "118 documents · 14 knowledge pieces · 84 links"
+    },
+    {
+     "at": 18.8,
+     "text": "Ask: 2 documents where substance is tafamidis",
+     "sub": "answered in EMA medicine overviews, the pack just added · no language model"
+    },
+    {
+     "at": 22.4,
+     "text": "Drop a pack. Add another. Search and ask across them.",
+     "sub": "mountabledatasets.ca"
+    }
+   ],
+   "mp4_sha256": "996955aed4f2e946b4f88af806db18b1673d78ae86288854b28ef900b4ffad23",
+   "poster_sha256": "9ea743db206507134c56c1d5fab88d8ee92aaaa8a7407d3ff4b90187a35153e6",
+   "where": "Recorded from a local build of the pack prototype, with the real pack files dropped through Chrome's own drag and drop and the question typed, in real time; {site} shows the whole recording.",
+   "og_sha256": "e09e776e45dc17e1e0160a75e135918b6eaf0072e1d4883988ab74868e214196"
   }
  ],
  "og_sha256": "2c5fea24cf179937ef8b2b5ee0a370e97d00fdd9d1077bec09506f8af6197dfd"
