@@ -28,6 +28,28 @@
   "date": "December 2026"
  },
  {
+  "title": "The Same Decisions in Assembly, WebAssembly and WebGL",
+  "venue": "Zenodo (technical note)",
+  "status": "",
+  "line": "Reimplements System One, the small trained model that judges requests to Agentic Datasets under Brain API, in three runtimes written without any machine-learning framework: x86-64 assembly (a 39,992-byte static binary with no C library), Rust compiled to WebAssembly (a 103,345-byte module) and WebGL2 shaders in a browser, each with its own tokenizer and forward pass.",
+  "note": "",
+  "links": [
+   {
+    "label": "",
+    "url": "https://doi.org/10.5281/zenodo.25317813"
+   },
+   {
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/pulse/same-decisions-assembly-webassembly-webgl-alexander-chernov-bnsec/"
+   },
+   {
+    "label": "Reprint",
+    "url": "https://portfolio.chernov.ca/articles/system-one-native-runtimes.html"
+   }
+  ],
+  "date": "December 2026"
+ },
+ {
   "title": "What an Agent Reads With and Without a Semantic Gateway",
   "venue": "Zenodo (technical note)",
   "status": "",
@@ -188,24 +210,5 @@
    }
   ],
   "date": "2001"
- },
- {
-  "title": "The Same Decisions in Assembly, WebAssembly and WebGL",
-  "venue": "LinkedIn",
-  "status": "Article",
-  "group": "Articles",
-  "line": "System One, the small trained model that judges requests to Agentic Datasets under Brain API, now runs in three runtimes written without any machine-learning framework: x86-64 assembly, Rust compiled to WebAssembly, and WebGL2 shaders in a browser.",
-  "note": "",
-  "links": [
-   {
-    "label": "LinkedIn",
-    "url": "https://www.linkedin.com/pulse/same-decisions-assembly-webassembly-webgl-alexander-chernov-bnsec/"
-   },
-   {
-    "label": "Reprint",
-    "url": "https://portfolio.chernov.ca/articles/system-one-native-runtimes.html"
-   }
-  ],
-  "date": "December 2026"
  }
 ]

@@ -274,6 +274,21 @@
 
         <div class="paper-card">
             <div class="paper-card-header">
+                <h2>The Same Decisions in Assembly, WebAssembly and WebGL</h2>
+            </div>
+            <div class="paper-card-body">
+                <div class="paper-meta">
+                    <span class="badge">Zenodo (technical note)</span>
+                    <span>Alexander Chernov · 2026</span>
+                </div>
+                <p class="paper-abstract">Reimplements System One, the small trained model that judges requests to Agentic Datasets under Brain API, in three runtimes written without any machine-learning framework: x86-64 assembly (a 39,992-byte static binary with no C library), Rust compiled to WebAssembly (a 103,345-byte module) and WebGL2 shaders in a browser, each with its own tokenizer and forward pass. On 18,067 held-out judgments over 3,393 requests, with 32-bit weights, all three produce the same tokens and the same decision as an independent reference on every request, no score differing by more than 0.000052, and each repeats its own output byte for byte (0 differences in 27,000 comparisons). With 8-bit weights the decision differs from the reference&#x27;s on 2 to 5 of the 3,393 requests, while held-out accuracy stays within 0.5 point of the GPU judge&#x27;s. With the assembly runtime as the judge, Agentium DB&#x27;s evaluation holds all three of its checks, 3,393 of 3,393 decision records byte-identical to Brain API&#x27;s own. The cost is time: the assembly runtime takes 17 to 24 times as long as the GPU judge.</p>
+                <p class="paper-citation">Technical note, Zenodo, 17 December 2026; first published on LinkedIn the same day. DOI 10.5281/zenodo.25317813. CC BY 4.0.</p>
+                <div class="paper-links"><a href="https://doi.org/10.5281/zenodo.25317813" class="btn btn-primary" rel="noopener">Publisher record</a></div>
+            </div>
+        </div>
+
+        <div class="paper-card">
+            <div class="paper-card-header">
                 <h2>What an Agent Reads With and Without a Semantic Gateway</h2>
             </div>
             <div class="paper-card-body">
