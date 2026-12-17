@@ -79,16 +79,16 @@
  "writing": {
   "name": "Writing",
   "hub": "https://portfolio.chernov.ca/articles/",
-  "sub": "Articles on LinkedIn, March to November 2026.",
+  "sub": "Articles on LinkedIn, March to December 2026.",
   "stats": [
    [
-    22,
+    24,
     "articles"
    ]
   ],
   "pages": 6,
-  "entries": 22,
-  "pdf_sha256": "923152055781fa82edc281779bea2f2e7e4534f2bb96247cb5cf5d5248630513",
-  "data_sha256": "785427a07b5a0bc409406012af003a9b82421af331ce975a844e73b312dd1e12"
+  "entries": 24,
+  "pdf_sha256": "d11f31e3b600225d830c562df14649a4931396b60669d8d57144029513bb13e0",
+  "data_sha256": "edb41c072ca9dc7a0b78fc75cd981273fb5d6bedc7770269bd209b464cdfd83b"
  }
 }

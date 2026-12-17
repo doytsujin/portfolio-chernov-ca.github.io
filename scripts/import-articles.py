@@ -87,7 +87,8 @@ def to_webp(source: Path, destination_dir: Path) -> str:
 # The link-preview image of each reprint is the article's LinkedIn cover, cut the way LinkedIn
 # shows it: the centre of the banner at 1200x630. The first file found is used; an article with
 # none gets the Writing card instead (scripts/articles-og.py), rather than a guessed figure.
-COVERS = ("images/banner_16x9.png", "images/cover.png")
+# An article whose cover is a rendered hero keeps it as images/hero_16x9.png.
+COVERS = ("images/hero_16x9.png", "images/banner_16x9.png", "images/cover.png")
 OG_SIZE = (1200, 630)
 
 

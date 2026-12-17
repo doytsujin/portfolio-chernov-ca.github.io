@@ -6,6 +6,8 @@ canonical version.
 
 | Article | First published |
 |---|---|
+| [The Same Decisions in Assembly, WebAssembly and WebGL](./system-one-native-runtimes.md) | [2026-12-17](https://www.linkedin.com/pulse/same-decisions-assembly-webassembly-webgl-alexander-chernov-bnsec/) |
+| [Building Ontologies with Agentic Datasets: From Static Knowledge Models to Governed Semantic Systems](./building-ontologies-agentic-datasets.md) | [2026-11-22](https://www.linkedin.com/pulse/building-ontologies-agentic-datasets-from-static-models-chernov-jfw7c/) |
 | [What an Agent Reads With and Without a Semantic Gateway](./what-an-agent-reads.md) | [2026-11-21](https://www.linkedin.com/pulse/what-agent-reads-without-semantic-gateway-alexander-chernov-wtmic/) |
 | [AI Is Stochastic, and the Process Inherits It](./ai-is-stochastic.md) | [2026-11-19](https://www.linkedin.com/pulse/ai-stochastic-process-inherits-alexander-chernov-btf0c/) |
 | [Scaling LangGraph, LlamaIndex, and CrewAI, Part 2: Load, Inference, and Authorization](./scaling-agent-frameworks-part-2.md) | [2026-11-15](https://www.linkedin.com/pulse/scaling-langgraph-llamaindex-crewai-part-2-load-alexander-chernov-7g3sc/) |

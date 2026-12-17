@@ -1,5 +1,17 @@
 [
   {
+    "title": "The Same Decisions in Assembly, WebAssembly and WebGL",
+    "date": "2026-12-17",
+    "slug": "system-one-native-runtimes",
+    "linkedin": "https://www.linkedin.com/pulse/same-decisions-assembly-webassembly-webgl-alexander-chernov-bnsec/"
+  },
+  {
+    "title": "Building Ontologies with Agentic Datasets: From Static Knowledge Models to Governed Semantic Systems",
+    "date": "2026-11-22",
+    "slug": "building-ontologies-agentic-datasets",
+    "linkedin": "https://www.linkedin.com/pulse/building-ontologies-agentic-datasets-from-static-models-chernov-jfw7c/"
+  },
+  {
     "title": "What an Agent Reads With and Without a Semantic Gateway",
     "date": "2026-11-21",
     "slug": "what-an-agent-reads",

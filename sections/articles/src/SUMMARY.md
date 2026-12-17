@@ -4,6 +4,8 @@
 
 ---
 
+- [The Same Decisions in Assembly, WebAssembly and WebGL](./system-one-native-runtimes.md)
+- [Building Ontologies with Agentic Datasets: From Static Knowledge Models to Governed Semantic Systems](./building-ontologies-agentic-datasets.md)
 - [What an Agent Reads With and Without a Semantic Gateway](./what-an-agent-reads.md)
 - [AI Is Stochastic, and the Process Inherits It](./ai-is-stochastic.md)
 - [Scaling LangGraph, LlamaIndex, and CrewAI, Part 2: Load, Inference, and Authorization](./scaling-agent-frameworks-part-2.md)
