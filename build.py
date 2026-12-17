@@ -407,6 +407,23 @@ def render_publication(pub: dict) -> str:
     )
 
 
+# Publications are peer-reviewed papers; an entry with a "group" (e.g. "Articles") is
+# not, and is listed under its own heading below the papers, never among them.
+GROUP_NOTES = {"Articles": "Not peer-reviewed. First published on LinkedIn and reprinted on this site."}
+
+
+def render_publications(pubs: list) -> str:
+    papers = [x for x in pubs if not x.get("group")]
+    html = f'<ul class="entries">{"".join(render_publication(x) for x in papers)}</ul>'
+    for group in dict.fromkeys(x["group"] for x in pubs if x.get("group")):
+        rows = [x for x in pubs if x.get("group") == group]
+        note = GROUP_NOTES.get(group, "")
+        html += (f'<h3 class="subgroup">{esc(group)}</h3>'
+                 + (f'<p class="section-note">{esc(note)}</p>' if note else "")
+                 + f'<ul class="entries">{"".join(render_publication(x) for x in rows)}</ul>')
+    return html
+
+
 def render_talk(t: dict) -> str:
     links = "".join(
         f'<a class="lnk" href="{esc(l["url"])}" target="_blank" '
@@ -895,6 +912,7 @@ section{margin-bottom:clamp(2.5rem,6vw,4.5rem);scroll-margin-top:1rem}
 .section-head{display:flex;align-items:baseline;gap:.75rem;margin:0 0 .3rem}
 h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0;letter-spacing:-.01em}
 .section-note{margin:0 0 1.6rem;color:var(--muted);font-size:.92rem}
+.subgroup{font-size:1.1rem;margin:2.2rem 0 .3rem}
 
 .copy{font:inherit;font-size:.72rem;line-height:1;padding:.32rem .55rem;cursor:pointer;
 background:var(--card);color:var(--muted);border:1px solid var(--line);
@@ -1379,7 +1397,7 @@ def build_index(data: dict) -> str:
     {section_head("publications", "Publications", p)}
     <p class="section-note">Peer-reviewed, newest first. The abstracts are on the
       <a href="papers/">papers page</a>.</p>
-    <ul class="entries">{"".join(render_publication(x) for x in data["publications"])}</ul>
+    {render_publications(data["publications"])}
   </section>
 
   <section id="talks">

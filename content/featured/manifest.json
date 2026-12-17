@@ -33,7 +33,7 @@
  "publications": {
   "name": "Publications",
   "hub": "https://portfolio.chernov.ca/papers/",
-  "sub": "Conference and workshop papers, preprints, a report, a technical note and a journal article.",
+  "sub": "Conference and workshop papers, preprints, a report, a technical note and a journal article, then an article on LinkedIn.",
   "stats": [
    [
     13,
@@ -46,12 +46,16 @@
    [
     2,
     "accepted"
+   ],
+   [
+    1,
+    "article"
    ]
   ],
   "pages": 9,
-  "entries": 13,
-  "pdf_sha256": "69754d3ea13ba8834c1be694ec02932380634032332101c3d233254a491c0948",
-  "data_sha256": "c72a34f9bc023658d5a7d02d6fe5d14305e98aa8bc37c00f8f5f010b1f1f049d"
+  "entries": 14,
+  "pdf_sha256": "6c8b5018a3f70c4b107295436c0134154e8f4846eda26b26feea5781f88f57ef",
+  "data_sha256": "fd72f8d718a6f611e029e22500191d108394ba2a179e9bf29a0af1098609e5fa"
  },
  "talks": {
   "name": "Tech Talks",
