@@ -53,17 +53,5 @@
     "date": "May 2026",
     "note": "SCS Digital Library and conference proceedings.",
     "links": []
-  },
-  {
-    "title": "The Same Decisions in Assembly, WebAssembly and WebGL",
-    "venue": "LinkedIn",
-    "date": "December 2026",
-    "group": "Articles",
-    "line": "System One, the small trained model that judges requests to Agentic Datasets under Brain API, now runs in three runtimes written without any machine-learning framework: x86-64 assembly, Rust compiled to WebAssembly, and WebGL2 shaders in a browser.",
-    "links": [
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/pulse/same-decisions-assembly-webassembly-webgl-alexander-chernov-bnsec/" },
-      { "label": "Reprint", "url": "https://portfolio.chernov.ca/articles/system-one-native-runtimes.html" },
-      { "label": "Zenodo", "url": "https://doi.org/10.5281/zenodo.25317813" }
-    ]
   }
 ]
