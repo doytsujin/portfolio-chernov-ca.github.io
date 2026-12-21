@@ -208,7 +208,11 @@ def render_project(p: dict, index: int, *, prefix: str, standalone: bool) -> str
     if p.get("summary"):
         parts.append(f'<p class="summary">{p["summary"]}</p>')
 
-    if p.get("image"):
+    # On its own page a project may show its live player in place of the still;
+    # the front page, with every project on it, keeps the still.
+    if standalone and p.get("embed"):
+        parts.append(live_player(p, prefix))
+    elif p.get("image"):
         alt = esc(p.get("caption") or p["title"])
         # The file's own size, so the browser reserves the figure's height
         # before the lazy image arrives. Without it the page grew under a
@@ -241,6 +245,39 @@ def render_project(p: dict, index: int, *, prefix: str, standalone: bool) -> str
     parts.append(link_list(p.get("links", []), prefix))
     parts.append(f"</{tag}>")
     return "\n".join(parts)
+
+
+# The framed page says how tall it is and is told this page's theme. Messages
+# count only from that frame and its own origin.
+LIVE_SCRIPT = """<script>
+(function(){
+  var f=document.currentScript.previousElementSibling.querySelector('iframe');
+  var origin=new URL(f.src).origin,root=document.documentElement;
+  function theme(){f.contentWindow.postMessage({embed:'theme',value:root.dataset.theme},origin);}
+  window.addEventListener('message',function(e){
+    if(e.source!==f.contentWindow||e.origin!==origin||!e.data)return;
+    if(e.data.embed==='ready')theme();
+    if(e.data.embed==='height'&&e.data.value>200&&e.data.value<4000)f.style.height=e.data.value+2+'px';
+  });
+  new MutationObserver(theme).observe(root,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>"""
+
+
+def live_player(p: dict, prefix: str) -> str:
+    """The project's own player in a frame, with the still for a reader without
+    script. The height is a first guess; the framed page sends the real one."""
+    e = p["embed"]
+    w, h = image_size(DOCS / "img" / p["image"])
+    return (
+        f'<figure><iframe src="{esc(e["src"])}" title="{esc(e["title"])}" loading="lazy" '
+        f'allow="autoplay" referrerpolicy="strict-origin-when-cross-origin" '
+        f'style="display:block;width:100%;height:{int(e["height"])}px;border:1px solid var(--line);'
+        f'border-radius:var(--radius)"></iframe>'
+        f'<noscript><img src="{prefix}img/{esc(p["image"])}" alt="{esc(p["caption"])}" '
+        f'width="{w}" height="{h}"></noscript>'
+        f'<figcaption>{e["caption"]}</figcaption></figure>\n{LIVE_SCRIPT}'
+    )
 
 
 def image_size(path: pathlib.Path) -> tuple[int, int]:
@@ -1589,6 +1626,12 @@ def check(name: str, doc: str, base: pathlib.Path) -> list[str]:
                 problems.append(f"{name}: video without {attr}: {tag[:60]}")
             elif not (base / m.group(1)).resolve().is_file():
                 problems.append(f"{name}: video {attr} referenced but not present: {m.group(1)}")
+
+    # A frame without a title is unnamed to a screen reader, and one that is
+    # not https is refused by the browser with no error on the page.
+    for tag in re.findall(r"<iframe [^>]*>", doc):
+        if not re.search(r'\stitle="[^"]+"', tag) or 'src="https://' not in tag:
+            problems.append(f"{name}: iframe without a title or an https address: {tag[:70]}")
 
     # The description is what a link preview prints under the title. Cut
     # mid-word it reads as a broken page, so it must end like a sentence or

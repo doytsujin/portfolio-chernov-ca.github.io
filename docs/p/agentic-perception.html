@@ -280,9 +280,20 @@ footer.bottom p{margin:0 0 .5rem}
 </div>
 <p class="lede">With the screen and the conversation, it names the right option and gives the reason. With only one of them, it says what is missing.</p>
 <p class="summary">Two people look at a slide and ask which option to take; an agent watching and listening answers them. Given both channels, it was right in 36 of 36 recorded runs. Given one, it declined in all 72 and never guessed. The page replays every run.</p>
-<figure><img src="../img/project-agentic-perception.webp" alt="One recorded run on perception.agenticdatasets.org. The listening part wrote “Maine” where the speaker said “main”; the branch names on the screen put it right in the answer. The timeline shows the speech, the one reading of the screen, and the answer 5.7 seconds after the question." width="2016" height="1684" loading="lazy" decoding="async">
-<figcaption>One recorded run on perception.agenticdatasets.org. The listening part wrote “Maine” where the speaker said “main”; the branch names on the screen put it right in the answer. The timeline shows the speech, the one reading of the screen, and the answer 5.7 seconds after the question.</figcaption>
-</figure>
+<figure><iframe src="https://perception.agenticdatasets.org/embed.html?case=05-ci-jobs" title="Agentic Perception: the player" loading="lazy" allow="autoplay" referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:960px;border:1px solid var(--line);border-radius:var(--radius)"></iframe><noscript><img src="../img/project-agentic-perception.webp" alt="One recorded run on perception.agenticdatasets.org. The listening part wrote “Maine” where the speaker said “main”; the branch names on the screen put it right in the answer. The timeline shows the speech, the one reading of the screen, and the answer 5.7 seconds after the question." width="2016" height="1684"></noscript><figcaption>The player from perception.agenticdatasets.org, opened on the build status case. The listening part wrote “Maine” where the speaker said “main”. With both channels the answer has the word right; with the sound alone it repeats the mistake. It plays with sound.</figcaption></figure>
+<script>
+(function(){
+  var f=document.currentScript.previousElementSibling.querySelector('iframe');
+  var origin=new URL(f.src).origin,root=document.documentElement;
+  function theme(){f.contentWindow.postMessage({embed:'theme',value:root.dataset.theme},origin);}
+  window.addEventListener('message',function(e){
+    if(e.source!==f.contentWindow||e.origin!==origin||!e.data)return;
+    if(e.data.embed==='ready')theme();
+    if(e.data.embed==='height'&&e.data.value>200&&e.data.value<4000)f.style.height=e.data.value+2+'px';
+  });
+  new MutationObserver(theme).observe(root,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 <p>Some questions cannot be answered from one source. The options are on a slide, and the conditions are said aloud. Agentic Perception joins the two. The picture arrives through a capture card, so nothing runs on the computer being watched, and the speech becomes text with the speaker’s name on each turn. When a question is heard, a small vision model reads the screen once, and a text model answers from what was read and what was said.</p>
 <p>The measurement uses 12 short cases, each a slide with four options and a conversation that sets the conditions. Every case ran three times in three settings: the screen alone, the sound alone, and the two together. Together they led to the correct choice every time, with its reason. Alone, neither led to a wrong one: all 72 answers say that the agent cannot tell, and name what it lacks. The median time from the end of the question to the answer was 6.9 seconds.</p>
 <p>One case showed something more. The speech model wrote “Maine” for “main”, the name of a software branch. From the sound alone, the agent repeated the error in all three runs. With the branch names in view, it used the right word in all three. One channel corrected the other.</p>

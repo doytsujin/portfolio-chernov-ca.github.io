@@ -1912,6 +1912,12 @@
     ],
     "og_image": "project-agentic-perception-card.webp",
     "image": "project-agentic-perception.webp",
+    "embed": {
+      "src": "https://perception.agenticdatasets.org/embed.html?case=05-ci-jobs",
+      "title": "Agentic Perception: the player",
+      "height": 960,
+      "caption": "The player from perception.agenticdatasets.org, opened on the build status case. The listening part wrote “Maine” where the speaker said “main”. With both channels the answer has the word right; with the sound alone it repeats the mistake. It plays with sound."
+    },
     "caption": "One recorded run on perception.agenticdatasets.org. The listening part wrote “Maine” where the speaker said “main”; the branch names on the screen put it right in the answer. The timeline shows the speech, the one reading of the screen, and the answer 5.7 seconds after the question.",
     "body": [
       "Some questions cannot be answered from one source. The options are on a slide, and the conditions are said aloud. Agentic Perception joins the two. The picture arrives through a capture card, so nothing runs on the computer being watched, and the speech becomes text with the speaker’s name on each turn. When a question is heard, a small vision model reads the screen once, and a text model answers from what was read and what was said.",
