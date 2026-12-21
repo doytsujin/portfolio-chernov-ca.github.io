@@ -12,6 +12,12 @@
     "blurb": "Selective visual inference with observable decisions, replayed over 1,712 contiguous dashcam frames."
   },
   {
+    "name": "Agentic Perception",
+    "url": "https://perception.agenticdatasets.org",
+    "kind": "site",
+    "blurb": "An agent that watches a screen, listens to a conversation and answers from both, or says what is missing: 108 recorded answers to play back with sound."
+  },
+  {
     "name": "Agentic Qubit",
     "url": "https://qubit.agenticdatasets.org",
     "kind": "site",
