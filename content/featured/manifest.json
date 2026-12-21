@@ -5,7 +5,7 @@
   "sub": "Live sites, demos, specifications and code.",
   "stats": [
    [
-    25,
+    26,
     "projects"
    ],
    [
@@ -17,7 +17,7 @@
     "product"
    ],
    [
-    9,
+    10,
     "live demo"
    ],
    [
@@ -26,9 +26,9 @@
    ]
   ],
   "pages": 11,
-  "entries": 25,
-  "pdf_sha256": "f8aa72394b6d723237f96f7dccffa14e8155eb4ecaab1b9354c4805c3e5f3006",
-  "data_sha256": "a67a1a71b7a22df849a00b25b28eec15edcaab83d5f9078518c0660f9d2c98f4"
+  "entries": 26,
+  "pdf_sha256": "f2a283abab186834d6f2d72f468894ccacbff14087df7310d7ab1ca53521fe62",
+  "data_sha256": "a274c43e6fd83859d1e0c2b2c5b183ccade9b121314a44dbe4cf42b5565478cd"
  },
  "publications": {
   "name": "Publications",

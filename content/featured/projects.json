@@ -487,8 +487,29 @@
     "url": "https://mountabledatasets.ca"
    },
    {
-    "label": "awaw.ai: In development",
-    "url": "https://awaw.ai/#development"
+    "label": "awaw.ai: Mountable Datasets",
+    "url": "https://awaw.ai/#mountable"
+   },
+   {
+    "label": "Demo videos: Zenodo 10.5281/zenodo.24910515",
+    "url": "https://doi.org/10.5281/zenodo.24910515"
+   }
+  ]
+ },
+ {
+  "slug": "agentic-perception",
+  "tag": "Live demo",
+  "period": "2026 – present",
+  "name": "Agentic Perception",
+  "desc": "An agent that sees a screen, hears a conversation and needs both",
+  "links": [
+   {
+    "label": "perception.agenticdatasets.org",
+    "url": "https://perception.agenticdatasets.org"
+   },
+   {
+    "label": "Agentic Vision: the same idea with cameras",
+    "url": "https://vision.agenticdatasets.org"
    }
   ]
  }
