@@ -27,7 +27,7 @@
   ],
   "pages": 11,
   "entries": 26,
-  "pdf_sha256": "6497009803c0719b957b84947ecfcb316ae4fcca406a8676b862e598432bace0",
+  "pdf_sha256": "ca37ce812605cd70a0aaa5c0f6f37c9bedc8ff549684bfb5a3d6e4e85140d0b3",
   "data_sha256": "bc546d5437605223522ea8f1cdf1c09fa0dd68622f350a97afe335718eeb7f37"
  },
  "publications": {
@@ -50,8 +50,8 @@
   ],
   "pages": 9,
   "entries": 14,
-  "pdf_sha256": "ba517c8ba75a0414cdd6ae65f24098cc2ede7cb621ee6504304f1ea8cea2d1b6",
-  "data_sha256": "0dbb5a14c50d324a5af803b491b74eaca971590c0f59fb265248f9f500b00a55"
+  "pdf_sha256": "31b623aa0a8efb3df4552f52ffe69e1db35c3dcc4396c3baf99e3a12b40d791d",
+  "data_sha256": "13beb7342ed8dcccebdc41cb96f282ee2d464f0ae8ba24ba89bd2e2d8e4aa322"
  },
  "talks": {
   "name": "Tech Talks",
@@ -73,7 +73,7 @@
   ],
   "pages": 5,
   "entries": 10,
-  "pdf_sha256": "f25ae14d238db5d29ff0ba41308c5e2e90f8f73eae6323072f5d95389cb101bf",
+  "pdf_sha256": "a5f3f0413d742d466f467e63c1396b9efa181c57fcbb9c316136be7b239b26dc",
   "data_sha256": "9b6afbeb9f12d6aeac2422ade87c8be48f21f52b47e61a516cf7cc297f0aa7be"
  },
  "writing": {
@@ -88,7 +88,7 @@
   ],
   "pages": 6,
   "entries": 24,
-  "pdf_sha256": "c0da68461e42d83486900b9f560f7b3911a3d3a83f02d844a1ef3b6f0f00fec2",
+  "pdf_sha256": "a314b10a268847eb3d3705301360893e7076456f469b9ab5311744e0dd0ee824",
   "data_sha256": "edb41c072ca9dc7a0b78fc75cd981273fb5d6bedc7770269bd209b464cdfd83b"
  }
 }
