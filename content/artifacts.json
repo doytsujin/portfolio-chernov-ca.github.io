@@ -15,7 +15,13 @@
     "name": "Agentic Perception",
     "url": "https://perception.agenticdatasets.org",
     "kind": "site",
-    "blurb": "An agent that watches a screen, listens to a conversation and answers from both, or says what is missing: 108 recorded answers to play back with sound."
+    "blurb": "An agent that watches a screen, listens to a conversation and answers from both, or says what is missing: 108 recorded answers to play back with sound, and a technical note archived on Zenodo.",
+    "links": [
+      {
+        "label": "Zenodo record",
+        "url": "https://doi.org/10.5281/zenodo.25536042"
+      }
+    ]
   },
   {
     "name": "Agentic Qubit",
