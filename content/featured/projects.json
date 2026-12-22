@@ -508,6 +508,10 @@
     "url": "https://perception.agenticdatasets.org"
    },
    {
+    "label": "Technical note: Zenodo 10.5281/zenodo.25536042",
+    "url": "https://doi.org/10.5281/zenodo.25536042"
+   },
+   {
     "label": "Agentic Vision: the same idea with cameras",
     "url": "https://vision.agenticdatasets.org"
    }

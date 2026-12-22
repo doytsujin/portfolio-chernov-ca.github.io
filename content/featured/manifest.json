@@ -27,8 +27,8 @@
   ],
   "pages": 11,
   "entries": 26,
-  "pdf_sha256": "f2a283abab186834d6f2d72f468894ccacbff14087df7310d7ab1ca53521fe62",
-  "data_sha256": "a274c43e6fd83859d1e0c2b2c5b183ccade9b121314a44dbe4cf42b5565478cd"
+  "pdf_sha256": "6497009803c0719b957b84947ecfcb316ae4fcca406a8676b862e598432bace0",
+  "data_sha256": "bc546d5437605223522ea8f1cdf1c09fa0dd68622f350a97afe335718eeb7f37"
  },
  "publications": {
   "name": "Publications",
@@ -50,7 +50,7 @@
   ],
   "pages": 9,
   "entries": 14,
-  "pdf_sha256": "55a1213cf9a2647b618dc8d92d6c9e599853baa68d43c89566d0bff3c694d236",
+  "pdf_sha256": "ba517c8ba75a0414cdd6ae65f24098cc2ede7cb621ee6504304f1ea8cea2d1b6",
   "data_sha256": "0dbb5a14c50d324a5af803b491b74eaca971590c0f59fb265248f9f500b00a55"
  },
  "talks": {
@@ -73,7 +73,7 @@
   ],
   "pages": 5,
   "entries": 10,
-  "pdf_sha256": "31159a87d4dd27ce6616fe33733d9addf6e92eb290d43bb1487c8a47a3287630",
+  "pdf_sha256": "f25ae14d238db5d29ff0ba41308c5e2e90f8f73eae6323072f5d95389cb101bf",
   "data_sha256": "9b6afbeb9f12d6aeac2422ade87c8be48f21f52b47e61a516cf7cc297f0aa7be"
  },
  "writing": {
@@ -88,7 +88,7 @@
   ],
   "pages": 6,
   "entries": 24,
-  "pdf_sha256": "d11f31e3b600225d830c562df14649a4931396b60669d8d57144029513bb13e0",
+  "pdf_sha256": "c0da68461e42d83486900b9f560f7b3911a3d3a83f02d844a1ef3b6f0f00fec2",
   "data_sha256": "edb41c072ca9dc7a0b78fc75cd981273fb5d6bedc7770269bd209b464cdfd83b"
  }
 }
